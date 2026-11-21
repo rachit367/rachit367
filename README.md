@@ -43,7 +43,7 @@ Last login: Thu Jul  2 09:41:07 2026 from IIIT-Kota, Rajasthan, IN
 ```console
 $ wc -l /var/log/open-source.log*
   14 merged upstream
-  12 in review at flowsint · payload · typesense-js · newman · razorpay-node · ToolJet
+  13 in review at bifrost · flowsint · payload · typesense-js · newman · razorpay-node · ToolJet
 ```
 
 <details>
@@ -63,6 +63,7 @@ $ wc -l /var/log/open-source.log*
 
 | log | PR | in review |
 | :--- | :--- | :--- |
+| `2026-11-20 [open]` | [bifrost#10280](https://github.com/maximhq/bifrost/pull/10280) | [fix]: bill observed usage when a passthrough stream is cancelled or times out |
 | `2026-06-09 [open]` | [flowsint#186](https://github.com/reconurge/flowsint/pull/186) | feat(enrichers): make domain_to_website extractions opt-out |
 | `2026-06-09 [open]` | [flowsint#184](https://github.com/reconurge/flowsint/pull/184) | feat(imports): add nmap XML importer |
 | `2026-05-19 [open]` | [payload#16676](https://github.com/payloadcms/payload/pull/16676) | fix: write per-locale values from siblingData when req.locale is 'all' |
