@@ -54,9 +54,9 @@ $ wc -l /var/log/open-source.log*
 | `2026-06-29 [merged]` | [pipeshub-ai#2606](https://github.com/pipeshub-ai/pipeshub-ai/pull/2606) | fix(python): install etcd3 from maintained fork for protobuf 4 compat |
 | `2026-06-24 [merged]` | [better-auth#10198](https://github.com/better-auth/better-auth/pull/10198) | fix: honor disableMigration on plugin schema tables |
 | `2026-06-23 [merged]` | [mastra#18350](https://github.com/mastra-ai/mastra/pull/18350) | fix(chroma): return per-metric similarity score from query() |
-| `2026-06-20 [merged]` | [flowsint#182](https://github.com/reconurge/flowsint/pull/182) | feat(enrichers): add domain_to_dns enricher using dnsx |
-| `2026-06-20 [merged]` | [flowsint#183](https://github.com/reconurge/flowsint/pull/183) | feat(types,enrichers): add Technology type and tech_detect transformer |
-| `2026-06-20 [merged]` | [flowsint#185](https://github.com/reconurge/flowsint/pull/185) | feat(types): detect MD5/SHA1/SHA256 file hashes on import |
+| `2026-06-20 [merged]` | [flowsint#182](https://github.com/flowsint/flowsint/pull/182) | feat(enrichers): add domain_to_dns enricher using dnsx |
+| `2026-06-20 [merged]` | [flowsint#183](https://github.com/flowsint/flowsint/pull/183) | feat(types,enrichers): add Technology type and tech_detect transformer |
+| `2026-06-20 [merged]` | [flowsint#185](https://github.com/flowsint/flowsint/pull/185) | feat(types): detect MD5/SHA1/SHA256 file hashes on import |
 | `2026-06-20 [merged]` | [pipeshub-ai#2517](https://github.com/pipeshub-ai/pipeshub-ai/pull/2517) | feat(frontend): add zoom level lock to document preview |
 | `2026-06-14 [merged]` | [pipeshub-ai#2506](https://github.com/pipeshub-ai/pipeshub-ai/pull/2506) | fix(backend): pin uuid to ^11.1.0 for CommonJS compatibility |
 | `2026-06-09 [merged]` | [pipeshub-ai#2507](https://github.com/pipeshub-ai/pipeshub-ai/pull/2507) | fix(frontend): point NEXT_PUBLIC_API_BASE_URL at the backend (:3000) |
@@ -69,8 +69,8 @@ $ wc -l /var/log/open-source.log*
 | `2026-12-01 [open]` | [bifrost#10684](https://github.com/maximhq/bifrost/pull/10684) | [fix]: Anthropic provider - forced web_search tool_choice reaches Responses targets as ... |
 | `2026-12-01 [open]` | [bifrost#10683](https://github.com/maximhq/bifrost/pull/10683) | [fix]: Core - send message_delta after held tool calls in injected-tool streams |
 | `2026-11-20 [open]` | [bifrost#10280](https://github.com/maximhq/bifrost/pull/10280) | [fix]: bill observed usage when a passthrough stream is cancelled or times out |
-| `2026-06-09 [open]` | [flowsint#186](https://github.com/reconurge/flowsint/pull/186) | feat(enrichers): make domain_to_website extractions opt-out |
-| `2026-06-09 [open]` | [flowsint#184](https://github.com/reconurge/flowsint/pull/184) | feat(imports): add nmap XML importer |
+| `2026-06-09 [open]` | [flowsint#186](https://github.com/flowsint/flowsint/pull/186) | feat(enrichers): make domain_to_website extractions opt-out |
+| `2026-06-09 [open]` | [flowsint#184](https://github.com/flowsint/flowsint/pull/184) | feat(imports): add nmap XML importer |
 | `2026-05-19 [open]` | [payload#16676](https://github.com/payloadcms/payload/pull/16676) | fix: write per-locale values from siblingData when req.locale is 'all' |
 | `2026-05-19 [open]` | [payload#16675](https://github.com/payloadcms/payload/pull/16675) | fix: support @next/env without default export on Next.js 15.5+ |
 | `2026-05-19 [open]` | [typesense-js#350](https://github.com/typesense/typesense-js/pull/350) | fix(types): use collection field in UnionSearchResponseRequestParams |
